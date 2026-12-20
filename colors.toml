@@ -1,0 +1,38 @@
+# Stormlight: storm-cloud blues with a pale-cloud text colour, sampled from
+# its background, the live wallpaper "Stormlight Over Fields" from
+# motionbgs.com (https://motionbgs.com/stormlight-over-fields).
+mode = "dark"
+
+accent = "#8fbce0"
+selection = "#34495c"
+muted = "#708496"
+
+background = "#17212b"
+dark_background = "#111920"
+darker_background = "#0c1217"
+lighter_background = "#22303d"
+
+foreground = "#cdd9e3"
+dark_foreground = "#8d9aa3"
+light_foreground = "#dbe5ed"
+bright_foreground = "#eef4f8"
+
+# Window frames: open sky fading into hill grass; idle windows a softer sky blue.
+hyprland_active_border = "rgba(a9cdeaee) rgba(c3d69aee) 45deg"
+hyprland_inactive_border = "rgba(5d7a95aa)"
+
+red = "#d4836f"
+yellow = "#cfc062"
+orange = "#d99e6f"
+green = "#9bb068"
+cyan = "#86b0b5"
+blue = "#7ba4c9"
+magenta = "#b596b8"
+brown = "#8a6f54"
+
+bright_red = "#e6a08c"
+bright_yellow = "#e2d67e"
+bright_green = "#b8cb86"
+bright_cyan = "#a6ccd0"
+bright_blue = "#9fc2e2"
+bright_magenta = "#ceb2d0"
