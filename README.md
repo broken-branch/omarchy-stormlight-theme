@@ -1,5 +1,11 @@
 # Stormlight
 
+**This theme has a moving background.** The clouds drift in a short loop. It stops on battery or when you turn animations off.
+
+![Stormlight's background in motion](motion.gif)
+
+[The full video](backgrounds/loops/1-stormlight-over-fields.mp4)
+
 An Omarchy theme in storm-cloud blues with a pale-cloud text color, and an
 animated background of light breaking over green fields.
 
@@ -27,7 +33,8 @@ omarchy theme remove stormlight
 |---|---|
 | `colors.toml` | The palette every app's colors are generated from |
 | `backgrounds/` | The background: a still, and in `loops/` the video Omarchy plays over it |
-| `preview.png` | The picture above |
+| `motion.gif` | The moving picture at the top, a small copy of the loop |
+| `preview.png` | The desktop picture above |
 
 ## The background
 
